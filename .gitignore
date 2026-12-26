@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+cache/
+artifacts/
+typechain-types/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+
+# Intermediate report HTML (keep final PDF)
+report.html
+

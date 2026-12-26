@@ -1,0 +1,22 @@
+{
+  "name": "deploy-two-tokens-2-4",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ITLBT801 Assignment 2.4 - ERC-20 VoucherToken and Non-transferable ERC-721 SkillBadge",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "demo": "hardhat run scripts/demo.cjs"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.8",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.17"
+  }
+}

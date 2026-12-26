@@ -1,0 +1,11 @@
+{
+  "name": "ITLBT801 Blockchain Skill Badge #1",
+  "description": "Non-transferable soulbound ERC-721 Skill Badge certifying completion of core smart contract labs in ITLBT801 Blockchain Technology.",
+  "image": "ipfs://bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi/skill-badge.png",
+  "attributes": [
+    { "trait_type": "Course", "value": "ITLBT801 Blockchain Technology" },
+    { "trait_type": "Recipient", "value": "UMUTONIWASE Florence" },
+    { "trait_type": "Skill Level", "value": "Intermediate" },
+    { "trait_type": "Transferable", "value": "No (Soulbound)" }
+  ]
+}
